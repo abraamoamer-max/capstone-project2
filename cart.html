@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cart | NOVA Bookstore</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>NOVA Bookstore</h1>
+   <nav>
+    <a href="index.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="cart.html">Cart</a>
+    <a href="orders.html">My Orders</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+</nav>
+</header>
+
+<section class="cart-section">
+    <h2>Your Shopping Cart</h2>
+
+    <div class="cart-container">
+
+        <div class="cart-item">
+            <img src="images/book1.jpg">
+            <div class="item-info">
+                <h3>Book Title</h3>
+                <p>$19.99</p>
+            </div>
+            <div class="quantity">
+                <button>-</button>
+                <span>1</span>
+                <button>+</button>
+            </div>
+            <button class="remove-btn">Remove</button>
+        </div>
+
+        <div class="cart-summary">
+            <h3>Total: $19.99</h3>
+            <button class="checkout-btn"><a href="checkout.html" class="checkout-btn">Proceed to Checkout</a></button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 NOVA Bookstore</p>
+</footer>
+
+</body>
+</html>
